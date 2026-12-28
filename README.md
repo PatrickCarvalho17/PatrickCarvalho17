@@ -29,7 +29,6 @@ Toolkit de suporte técnico e segurança defensiva para analistas de TI. Central
 **Sistemas Operacionais**
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows-Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 **Infraestrutura**

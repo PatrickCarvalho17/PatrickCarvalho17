@@ -60,10 +60,6 @@ Toolkit de suporte técnico e segurança defensiva para analistas de TI. Central
 ![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Frameworks de Segurança**
-
-![CIS v8](https://img.shields.io/badge/CIS%20Controls-v8-blueviolet?style=for-the-badge)
-![NIST CSF](https://img.shields.io/badge/NIST-CSF-red?style=for-the-badge)
 
 ---
 

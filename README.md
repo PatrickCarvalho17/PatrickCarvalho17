@@ -1,8 +1,8 @@
 # Olá, eu sou Patrick Carvalho
 
-**Suporte Técnico N1/N2 em transição para Cybersecurity** • PowerShell • Windows • Blue Team
+**Suporte Técnico N1/N2* • PowerShell • Windows • Blue Team
 
-Atuo com suporte técnico presencial e remoto, administração de Active Directory, firewall pfSense, monitoramento e segurança de endpoint. Estou construindo meu portfólio em **cibersegurança**, com foco em **hardening de Windows**, **automação defensiva** e **ferramentas open-source** para operações de TI.
+Atuo com suporte técnico presencial e remoto, administração de Active Directory, firewall pfSense, monitoramento e segurança de endpoint. Estou construindo meu portfólio, com foco em **hardening de Windows**, **automação defensiva** e **ferramentas open-source** para operações de TI.
 
 ---
 
@@ -74,14 +74,6 @@ Toolkit de suporte técnico e segurança defensiva para analistas de TI. Central
 - **Conceitos Básicos de Redes** — Cisco Networking Academy (Jul/2025)
 - **Introdução à Cibersegurança** — Cisco Networking Academy (Jun/2025)
 
----
-
-## 📚 Estudando agora
-
-- Hardening de Windows Server e Active Directory
-- Blue Team — detecção e resposta a incidentes
-- Python para automação de segurança
-- Log Analysis & SIEM
 
 ---
 
@@ -93,4 +85,4 @@ Toolkit de suporte técnico e segurança defensiva para analistas de TI. Central
 
 ---
 
-⭐ *Do suporte a Cyber — automatizando o caminho, um script por vez.*
+⭐ *Analisando estruturas e automatizando o caminho, um script por vez.*

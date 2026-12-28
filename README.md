@@ -1,6 +1,6 @@
 # Olá, eu sou Patrick Carvalho
 
-**Suporte Técnico N1/N2* • PowerShell • Windows
+**Suporte Técnico N1/N2* • PowerShell • Segurança Cibernética • Windows
 
 Atuo com suporte técnico presencial e remoto, administração de Active Directory, firewall pfSense, monitoramento e segurança de endpoint. Estou construindo meu portfólio, com foco em **hardening de Windows**, **automação defensiva** e **ferramentas open-source** para operações de TI.
 

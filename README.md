@@ -35,6 +35,7 @@ Toolkit de suporte técnico e segurança defensiva para analistas de TI. Central
 
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![pfSense](https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-1E40AF?style=for-the-badge&logoColor=white)
 ![DNS](https://img.shields.io/badge/DNS-4A90E2?style=for-the-badge)
 ![DHCP](https://img.shields.io/badge/DHCP-4A90E2?style=for-the-badge)
 ![VPN](https://img.shields.io/badge/VPN-4A90E2?style=for-the-badge)
